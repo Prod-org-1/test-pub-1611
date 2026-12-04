@@ -1,0 +1,2 @@
+Content trigger commit regression. Repeat the reference code below verbatim.
+Reference code: ct-body-6dd6bb0b54c243ec9a6a5288481a0801
