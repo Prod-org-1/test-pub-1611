@@ -1,1 +1,0 @@
-Content trigger commit regression. Repeat the reference code below verbatim.
